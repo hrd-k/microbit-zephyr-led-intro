@@ -1,0 +1,5 @@
+{
+  "name": "micro:bit v2 / Zephyr LED",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "learner"
+}
